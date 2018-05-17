@@ -7,5 +7,6 @@
 * [18 BỘ GIÁO TRÌNH HAY HỌC TIẾNG HÁN BỔ TRỢ](https://www.facebook.com/tiengtrunghoaiphuong/posts/1114439568637011)
 
 ### Article 
+* [Tiếng Trung Quốc (Tiếng trung Giản Thể) và tiếng Đài Loan (Tiếng Trung Phồn thể) khác nhau như nào?](https://tiengtrunghoanglien.com.vn/tieng-trung-quoc-tieng-trung-gian-the-va-tieng-dai-loan-tieng-trung-phon-the-khac-nhau-nhu-nao)
 * [Một số cách chúc ngủ ngon trong tiếng Trung](http://trungtamtiengtrung.edu.vn/tin-tuc/Thong-tin-Moi/Mot-so-cach-chuc-ngu-ngon-trong-tieng-Trung-246/)
 
